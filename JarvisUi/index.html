@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JARVIS Voice UI - Neural Interface</title>
+  <meta name="description" content="Futuristic Voice-First Audio Input and Output AI Interface for JARVIS Local Docker LLM">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23ffffff'/><circle cx='50' cy='50' r='25' fill='%23000000'/></svg>">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Top Navigation HUD Bar -->
+    <header class="top-navbar">
+      <div class="nav-brand" id="brandLogoHome">
+        <span class="brand-symbol">💠</span>
+        <div class="brand-text-group">
+          <h1 class="brand-name">JARVIS<span>UI</span></h1>
+          <span class="brand-badge">Neural Audio Station</span>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <button class="nav-tab-btn active" id="tabHome" data-screen="home">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+            <line x1="8" y1="23" x2="16" y2="23"></line>
+          </svg>
+          <span>Voice Core</span>
+        </button>
+
+        <button class="nav-tab-btn" id="tabHistory" data-screen="history">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>History Archive</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Viewport Router Container -->
+    <main class="app-viewport" id="appViewport">
+      <!-- Active screen dynamically rendered here -->
+    </main>
+
+  </div>
+
+  <!-- Main Consolidated Screens Module -->
+  <script type="module" src="./screen/screen.js"></script>
+</body>
+</html>
