@@ -25,4 +25,5 @@ yarn-error.*
 .env*.local
 
 # Node (if any local tooling is used)
-node_modules/
+/node_modules/
+!**/assets/node_modules/

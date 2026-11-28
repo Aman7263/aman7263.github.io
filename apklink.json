@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-11-21T17:27:03Z",
+  "projects": [
+    {
+      "id": "amrey-foundation",
+      "name": "The Amrey Foundation",
+      "owner": "theamrey",
+      "basePath": "/theamry",
+      "apkUrl": "https://expo.dev/accounts/theamrey/projects/theamrey-foundation/builds/d460420f-af21-40f1-ba3f-0095cf69d25a",
+      "updatedAt": "2026-11-21T12:00:00Z",
+      "lastBuildUpdate": "21 Nov 2026, 05:30 PM IST"
+    },
+    {
+      "id": "veyano",
+      "name": "Veyano",
+      "owner": "veyano-ecosystem",
+      "basePath": "/veyano",
+      "apkUrl": "https://expo.dev/artifacts/eas/PVGGZ_dchC5kA1ZivPQz3164hTw__jkGaz0GhFBgtIE.apk",
+      "updatedAt": "2026-11-21T12:00:00Z",
+      "lastBuildUpdate": "21 Nov 2026, 05:30 PM IST"
+    },
+    {
+      "id": "veyano-focus",
+      "name": "Veyano Focus",
+      "owner": "veyano-ecosystem",
+      "basePath": "/veyano/focus",
+      "apkUrl": "https://expo.dev/artifacts/eas/9mYg_A_8m66C22l6JL5m_HCKfzStrygZ6EP_uHzQhoo.apk",
+      "updatedAt": "2026-11-21T12:00:00Z",
+      "lastBuildUpdate": "21 Nov 2026, 05:30 PM IST"
+    },
+    {
+      "id": "veyano-learn",
+      "name": "Veyano Learn",
+      "owner": "veyano-ecosystem",
+      "basePath": "/veyano/learn",
+      "apkUrl": "https://expo.dev/artifacts/eas/4Rkf4GkOgyW8Cx6RNNPZyYAHQcVcuy0nFeDI3OEkGK8.apk",
+      "updatedAt": "2026-11-21T12:00:00Z",
+      "lastBuildUpdate": "21 Nov 2026, 05:30 PM IST"
+    },
+    {
+      "id": "veyano-sangan",
+      "name": "Veyano Sangan",
+      "owner": "veyano-ecosystem",
+      "basePath": "/veyano/sangan",
+      "apkUrl": "https://expo.dev/accounts/veyano-ecosystem/projects/veyano-sangan/builds/46a0ffe1-3da9-4070-8e99-fd033cc29460",
+      "updatedAt": "2026-11-21T12:00:00Z",
+      "lastBuildUpdate": "21 Nov 2026, 05:30 PM IST"
+    },
+    {
+      "id": "theamreyworld",
+      "name": "TheAmreyWorld",
+      "owner": "theamrey",
+      "basePath": "",
+      "apkUrl": "https://expo.dev/accounts/theamrey/projects/theamreyworld",
+      "updatedAt": "2026-11-21T13:30:06Z",
+      "lastBuildUpdate": "21 Nov 2026, 07:00 PM IST"
+    }
+  ]
+}
